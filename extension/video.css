@@ -1,0 +1,28 @@
+/* Hide complete slots including their links. Keep the tags, description and comment component. */
+:root:not([data-bf-show-ads]) .left-container :is(
+  .strip-ad, .strip-ad-inner, .ad-report.left-banner, .ad-report.ad-floor-exp, .activity-m-v1, .activity-m,
+  #activity_vote, #activity-m-v1, .activity-banner, .video-page-game-card
+),
+:root:not([data-bf-show-ads]) .left-container > :is(a, .ad-report)[href*="//cm.bilibili.com/"],
+:root:not([data-bf-show-ads]) .left-container > :is(div, section):not(#commentapp, #v_desc, .video-tag-container):has(> a[href*="//cm.bilibili.com/"]),
+/* The special recommendation has no ad label. Its class and destination identify it. */
+:root:not([data-bf-show-ads]) .right-container :is(
+  .video-page-special-card-small, .video-page-game-card-small, .right-bottom-banner, #right-bottom-banner
+),
+:root:not([data-bf-show-ads]) .right-container :is(.rec-list > *, .video-page-card-small):has(
+  a[href*="specialRecommendByOp"], a[href*="bilibili.com/blackboard/"], a[href*="//cm.bilibili.com/"], .ad-tag, .video-card-ad-small
+),
+:root:not([data-bf-show-ads]) :is(#slide_ad, #slide-ad-exp, .slide-ad-exp),
+:root:not([data-bf-show-ads]) .right-container :is(.video-card-ad-small, .video-card-ad-large, .strip-ad),
+:root:not([data-bf-show-ads]) .right-container :is(.video-pod-above-modules__inner, .rcmd-tab)
+  > a[href*="//cm.bilibili.com/"],
+:root:not([data-bf-show-ads]) .right-container :is(.video-pod-above-modules__inner, .rcmd-tab)
+  > :is(div, section):not(#danmukuBox, .recommend-list-v1, .video-pod):has(> a[href*="//cm.bilibili.com/"]) {
+  display: none !important;
+  pointer-events: none !important;
+}
+
+/* Optional. Preserve the uploader, danmaku list, episodes, and comments. */
+:root[data-bf-hide-related] .right-container :is(.rcmd-tab, .recommend-list-v1) {
+  display: none !important;
+}

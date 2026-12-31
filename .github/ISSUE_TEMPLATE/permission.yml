@@ -1,0 +1,30 @@
+name: 授权申请
+description: 申请引用代码、分发、改版、上架或商业使用
+title: "[授权申请] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        申请和回复均公开可见。不要填写私人邮箱、密钥或其他敏感信息。
+        提交申请不等于获准。请等作者 sakura6227 明确书面同意后再按批准范围使用。
+  - type: textarea
+    id: use
+    attributes:
+      label: 项目、用途和所用版本
+      description: 写明将用到哪些代码、准备作哪些修改，有公开项目地址时可附上。
+    validations:
+      required: true
+  - type: textarea
+    id: distribution
+    attributes:
+      label: 发布渠道和商业用途
+      description: 说明分发范围、是否上架、是否收费或以其他方式取得收入。
+    validations:
+      required: true
+  - type: textarea
+    id: credit
+    attributes:
+      label: 拟使用的署名和原项目链接
+      placeholder: "基于 BiliFocus，由 sakura6227 创作。https://github.com/sakura6227/BiliFocus"
+    validations:
+      required: true

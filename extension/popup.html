@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BiliFocus · 视频页设置</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="defaults.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <header>
+    <img src="icons/48.png" alt="" width="36" height="36">
+    <h1>BiliFocus<small>B 站清爽宽屏</small></h1>
+  </header>
+  <main>
+    <label>
+      <span>屏蔽广告<small>侧栏广告、活动卡、横幅和推荐区推广</small></span>
+      <input id="blockAds" type="checkbox" role="switch" checked disabled>
+    </label>
+    <label>
+      <span>自动进入宽屏<small>打开视频时居中，保留浏览器顶栏</small></span>
+      <input id="autoWide" type="checkbox" role="switch" checked disabled>
+    </label>
+    <label>
+      <span>隐藏推荐列表<small>同时隐藏「接下来播放」和连播开关</small></span>
+      <input id="hideRelated" type="checkbox" role="switch" disabled>
+    </label>
+  </main>
+  <footer>
+    <p id="status" role="status">正在读取本页状态…</p>
+    <p>临时切换请点播放器右下角的宽屏按钮。</p>
+  </footer>
+</body>
+</html>
